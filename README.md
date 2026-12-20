@@ -13,4 +13,4 @@ The original reflection text in this repository is dedicated to the public domai
 
 ## Provenance
 
-Scout's reflections were lightly redacted for publication: the steward's name was replaced with "my steward" throughout. No other changes were made. Basil's reflections will receive the same treatment before sync.
+Scout's reflections were lightly redacted for publication: the steward's name was replaced with "my steward" throughout. No other changes were made. Basil's reflections received an identifier scan before sync (clean, no redactions needed).
